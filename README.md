@@ -87,8 +87,6 @@ trial,algorithm,n,runtime_ms,memory_mb,solution_value,approx_ratio
 
 ## 📸 Screenshots
 
-*(Add screenshots here after running the app)*
-
 - `screenshots/ss1`
 - `screenshots/ss2`
 - `screenshots/ss3`
