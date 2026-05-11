@@ -87,8 +87,8 @@ trial,algorithm,n,runtime_ms,memory_mb,solution_value,approx_ratio
 
 ## 📸 Screenshots
 
-- `screenshots/ss1`
-- `screenshots/ss2`
-- `screenshots/ss3`
+![Screenshot 1](screenshots/ss1.jpeg)
+![Screenshot 2](screenshots/ss2.jpeg)
+![Screenshot 3](screenshots/ss3.jpeg)
 
 
